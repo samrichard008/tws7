@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", "Noto Sans Tamil", "Noto Sans Sinhala", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Tamil", "Noto Sans Sinhala", system-ui, sans-serif;
+  --font-tamil: "Noto Sans Tamil", "Plus Jakarta Sans", sans-serif;
+  --font-sinhala: "Noto Sans Sinhala", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f3f5f9;
+    color: #12233f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: #f3f5f9;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.m3-card {
+  box-shadow: 0 2px 12px rgba(18, 35, 63, 0.05), 0 1px 2px rgba(18, 35, 63, 0.04);
+}
+
+.m3-fab {
+  box-shadow: 0 8px 24px rgba(18, 35, 63, 0.22), 0 2px 6px rgba(18, 35, 63, 0.12);
+}
+
+.font-tamil {
+  font-family: var(--font-tamil);
+  line-height: 1.65;
+}
+
+.font-sinhala {
+  font-family: var(--font-sinhala);
+  line-height: 1.68;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

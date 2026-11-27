@@ -1,0 +1,6 @@
+{
+  "name": "The Way of Salvation — Trilingual Discipleship Guide",
+  "description": "Interactive 10-point discipleship and evangelism teaching guide in English, Tamil, and Sinhala with synchronized Tamil voice narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

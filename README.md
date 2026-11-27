@@ -1,11 +1,39 @@
-<div align="center">
+# The Way of Salvation — இரட்சிப்பின் வழி • ගැලවීමේ මාර්ගය
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Interactive 10-point trilingual discipleship and evangelism web application (English, Tamil, and Sinhala) with synchronized Tamil voice narration, interactive theological diagrams, visual study progress tracking, scripture index, and church/online prayer support.
 
-  <h1>Built with AI Studio</h2>
+## Publish Live Link on GitHub Pages (Free)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This repository is pre-configured with relative Vite asset paths (`base: './'`) and an automated GitHub Actions deployment workflow (`.github/workflows/deploy.yml`).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **Create a new public repository on GitHub** (for example: `the-way-of-salvation`).
+2. **Upload or push all project files** to the `main` branch:
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit: The Way of Salvation web app"
+   git branch -M main
+   git remote add origin https://github.com/<your-username>/<your-repo-name>.git
+   git push -u origin main
+   ```
+3. **Enable GitHub Pages**:
+   - Open your repository on GitHub.
+   - Go to **Settings → Pages**.
+   - Under **Build and deployment → Source**, select **GitHub Actions**.
+4. Wait ~1–2 minutes for the **Deploy to GitHub Pages** workflow under the **Actions** tab to finish.
+5. Your live shareable link will be ready at:
+   `https://<your-username>.github.io/<your-repo-name>/`
 
-</div>
+## Local Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
